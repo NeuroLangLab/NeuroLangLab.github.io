@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li class="active"><a href="#">Publications</a></li>
@@ -30,15 +31,12 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-         
-         <h4>Journal publications</h4>
-         <p>
-            <strong>* Corresponding author</strong>
-            <ul>
+            </nav>
+         </header>
+         <main class="inner-page publication">
+            <h1>Journal publications</h1>
+         <p class="author-note"><strong>* Corresponding author</strong></p>
+<ul class="entry-list">
                <li class="publication">Hong, C., Teng, X., Li, Y., Hsu, S. M., Tsao, F. M., Wong, P., & <b>Feng, G.*</b> (2026). Language-specific Tonal Features Drive Speaker-Listener Neural Synchronization. <i>Journal of Neuroscience</i>.</li>
                <li class="publication">Li, W., Wang, J., Li, X., & <b>Feng, G.*</b> (2026). Embodied semantics and prior knowledge support learning of abstract concepts. <i>SSRN: https://dx.doi.org/10.2139/ssrn.6386957</i>.</li>
                <li class="publication">S Yang, S Yu, X Jiang, S Wang, <b>G Feng*</b> (2026). Predictive and feedback signals differently shape the formation of group-level and individualized language representations. <i>arXiv preprint arXiv:2605.09409</i>.</li>
@@ -73,22 +71,18 @@
                <li class="publication">Zhu, Z., Wang, S., <b>Feng, G.</b>, Liu, Y., (2011). Left inferior frontal gyrus and semantic unification in sentence comprehension. <i>Advances in Psychological Science, 19(8), 1147-1158</i>.</li>
                <li class="publication">Zhu, Z., Wang, S., <b>Feng, G.</b>, Li, G., (2011). The neural basis of semantic unification. <i>Journal of Psychological Science, 19(8), 1147-1158</i>.</li>
             </ul>
-         </p>
          <hr>
          <h4>Patents</h4>
-         <p>
-            <ul>
+         <ul class="entry-list">
                <li class="Patent">Wong, P.C.M., <b>Feng, G.</b>, Yang, N.M. Neural Predictors of Language Skill Outcomes in Cochlear Implantation Patients. <i>US Patent (Patent No. 11,607,309. 2023, Washington, DC: U.S. Patent and Trademark Office)</i>.</li>
                <li class="Patent">Wong, P.C.M., Novitskiy, N., <b>Feng, G.</b>, et al. Forecasting Developmental Language and Communication Outcomes in Healthy Children (預測嬰幼兒的發育語言和交流能力的方法和工具). <i>PRC Patent (PRC Patent No. ZL202010692253.5. 2023); Macao Patent (Ref. No. J/007105)</i>.</li>
             </ul>
-         </p>
          <hr>
          <h4>Recent conference presentations</h4>
-         <p>
-            <ul>
+         <ul class="entry-list">
                <li class="presentation">Chen Hong, Xiangbing Teng, Yu Li, Shen-Mou Hsu, Feng-Ming Tsao, Patrick C. M. Wong, <b>Gangyi Feng</b>. Sublexical linguistic features drive the speaker-listener neural synchronization. <i>SNL 2024</i>.</li>   
             </ul>
-         </p>
+         </main>
       </div>
 
       <!-- Le javascript
@@ -96,13 +90,5 @@
       <!-- Placed at the end of the document so the pages load faster -->
       <script src="js/jquery-1.9.1.min.js"></script>
       <script src="js/bootstrap.min.js"></script>
-      <script>
-         $(document).ready(function() {
-             $(document.body).scrollspy({
-                 target: "#navparent"
-             });
-         });
-         
-      </script>
    </body>
 </html>

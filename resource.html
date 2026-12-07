@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -30,13 +31,11 @@
                         <li class="active"><a href="#">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-
-         <section>
-            <h3>Available Resources</h3>
+            </nav>
+         </header>
+         <main class="inner-page resource">
+            <section>
+            <h1>Available Resources</h1>
             <hr>
             <ul class="resource-list">
                <li>
@@ -72,7 +71,7 @@
             </ul>
          </section>
          <hr>
-         
+         </main>
       </div>
 
       <!-- Le javascript
@@ -80,13 +79,5 @@
       <!-- Placed at the end of the document so the pages load faster -->
       <script src="js/jquery-1.9.1.min.js"></script>
       <script src="js/bootstrap.min.js"></script>
-      <script>
-         $(document).ready(function() {
-             $(document.body).scrollspy({
-                 target: "#navparent"
-             });
-         });
-         
-      </script>
    </body>
 </html>

@@ -12,18 +12,19 @@
       <link href="css/theme.css" rel="stylesheet">
       <link href="css/showindow.css" rel="stylesheet">
       <meta name="google-site-verification" content="SYJUqMMQ3iRU7nCY0W2qUX8dokH2emd85bOua252gt4" />
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
-   <body>
+   <body class="home">
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li class="active"><a href="#">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -32,11 +33,10 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row-fluid">
+            </nav>
+         </header>
+         <div class="row-fluid intro">
+            <img class="lab-panorama" src="img/subhead2.png" alt="NLL lab, The Chinese University of Hong Kong">
             <div class="span5">
                <p>
                   Welcome to the Neurobiology of Language Learning (NLL) Lab @ The Chinese University of Hong Kong (CUHK)! Our lab focuses on various contemporary cognitive neuroscience research approaches, including event-related potentials (ERP), functional magnetic resonance imaging (fMRI), and diffusion tensor imaging (DTI), in addition to systems neuroscience techniques such as multivariate neural decoding and connectivity pattern analyses. We aim to gain a deeper understanding of the cognitive and neural mechanisms underlying language learning and processing in children, adults, and clinical populations (e.g., children with cochlear implants and aphasia). Our goal is to identify critical brain pathways and uncover the mechanisms involved in language learning and representation, which facilitate the development of more precise predictive models that forecast language learning success, development, and recovery, ultimately providing evidence-based tools for enhancing language learning and rehabilitation. 
@@ -47,46 +47,46 @@
                   <div class="carousel-inner">
                      <div class="item active">
                         <a href="https://arxiv.org/abs/2511.14453" target="_blank">
-                           <img src="images/photo_20052026.png" class="carousel-image" alt="" style="width: 314px; height: 350px;">
+                           <img src="images/photo_20052026.png" class="carousel-image" alt="">
                         </a>
                         <div class="carousel-caption">
-                           <h4 style="font-size: 10px;">Multi-network Topology Underlying Individual Language Learning Success</h4>
+                           <h4>Multi-network Topology Underlying Individual Language Learning Success</h4>
                         </div>
                      </div>
                      <div class="item">
                         <a href="news30012024.html">
-                           <img src="images/news_30012024.jpg" class="carousel-image" alt="" style="width: 350px; height: 350px;">
+                           <img src="images/news_30012024.jpg" class="carousel-image" alt="">
                         </a>
                         <div class="carousel-caption">
-                           <h4 style="font-size: 10px;">Congratulations to Professor Feng Gangyi on Receiving the CRF 2023/24 Young Collaborative Research Grant</h4>
+                           <h4>Congratulations to Professor Feng Gangyi on Receiving the CRF 2023/24 Young Collaborative Research Grant</h4>
                         </div>
                      </div>
                      <div class="item">
                         <a href="https://www.youtube.com/watch?si=SCDvz8waXMKWa6fR&v=nMZF87zt-Q4&feature=youtu.be" target="_blank">
-                           <img src="images/photo_30052025.png" class="carousel-image" alt="" style="width: 394px; height: 350px;">
+                           <img src="images/photo_30052025.png" class="carousel-image" alt="">
                         </a>
                         <div class="carousel-caption">
-                           <h4 style="font-size: 10px;">Prof. Feng's Interview by RTHK</h4>
+                           <h4>Prof. Feng's Interview by RTHK</h4>
                         </div>
                      </div>
                      <div class="item">
                         <a href="news07112024.html">
-                           <img src="images/photo_07112024.png" class="carousel-image" alt="" style="width: 350px; height: 350px;">
+                           <img src="images/photo_07112024.png" class="carousel-image" alt="">
                         </a>
                         <div class="carousel-caption">
-                           <h4 style="font-size: 10px;">One paper accepted by SNL 2024. Congratulations to Chen Hong!</h4>
+                           <h4>One paper accepted by SNL 2024. Congratulations to Chen Hong!</h4>
                         </div>
                      </div>
                      <div class="item">
-                        <a><img src="images/Lab_photo1.jpg" class="carousel-image" alt="" style="width: 466px; height: 350px;"></a>
+                        <a><img src="images/Lab_photo1.jpg" class="carousel-image" alt=""></a>
                         <div class="carousel-caption">
-                           <h4 style="font-size: 10px;">Lab Photos</h4>
+                           <h4>Lab Photos</h4>
                         </div>
                      </div>
                      <div class="item">
-                        <a><img src="images/Lab_photo3.jpg" class="carousel-image" alt="" style="width: 654px; height: 350px;"></a>
+                        <a><img src="images/Lab_photo3.jpg" class="carousel-image" alt=""></a>
                         <div class="carousel-caption">
-                           <h4 style="font-size: 10px;">Lab Photos</h4>
+                           <h4>Lab Photos</h4>
                         </div>
                      </div>
                   </div>
@@ -108,76 +108,78 @@
                <hr>
 
                <h4>News</h4>
+               <div class="lab-news">
                <p>
-                  <span class="label label-info">[May, 2026]</span>
+                  <span class="label label-info">[May, 2026]</span><span class="news-copy">
                   <a href="news20052026.html" target="_blank"> Our speech therapy collaboration project is actively recruiting participants. </a>
-               </p>
+               </span></p>
 
                <p>
-                  <span class="label label-info">[Apr, 2026]</span>
+                  <span class="label label-info">[Apr, 2026]</span><span class="news-copy">
                   <font color="red">
                   <strong> Openings: </strong>
                   </font>
                   <strong><a href="https://mp.weixin.qq.com/s/QaPeS0QVS6jSKnWFLMQ4ug" target="_blank"> 港中大招聘博士后及研究助理 </a></strong>
-               </p>
+               </span></p>
 
                <p>
-                  <span class="label label-info">[Jan, 2026]</span>
+                  <span class="label label-info">[Jan, 2026]</span><span class="news-copy">
                   <font color="red">
                   <strong> Openings: </strong>
                   </font>
                   <strong><a href="news22012026.html" target="_blank"> Research Assistant Position at the Neurobiology of Language Learning Lab, CUHK </a></strong>
-               </p>
+               </span></p>
 
                <p>
-                  <span class="label label-info">[Nov, 2025]</span>
+                  <span class="label label-info">[Nov, 2025]</span><span class="news-copy">
                   <a href="news11112025.html"> One paper accepted by <strong>Neuroscience & Biobehavioral Reviews</strong>. Congratulations to Nan Wang! </a>
-               </p>
+               </span></p>
                
                <p>
-                  <span class="label label-info">[Oct, 2025]</span>
+                  <span class="label label-info">[Oct, 2025]</span><span class="news-copy">
                   <font color="red">
                   <strong> Openings: </strong>
                   </font>
                   <strong><a href="news23102025.html" target="_blank"> 香港中文大学语言学习神经机制实验室 (Neurobiology of Language Learning Lab, Department of Linguistics and Modern Languages, CUHK) 现面向全球诚聘博士后研究员 </a></strong>
-               </p>
+               </span></p>
 
                <p>
-                  <span class="label label-info">[May, 2025]</span>
+                  <span class="label label-info">[May, 2025]</span><span class="news-copy">
                   <a href="https://www.youtube.com/watch?si=SCDvz8waXMKWa6fR&v=nMZF87zt-Q4&feature=youtu.be" target="_blank"> Prof. Feng's Interview by RTHK. </a>
-               </p>
+               </span></p>
 
                <p>
-                  <span class="label label-info">[Feb, 2025]</span>
+                  <span class="label label-info">[Feb, 2025]</span><span class="news-copy">
                   <strong><a href="research.html" style="color: red;"> We are currently recruiting participants for our study! Generous cash rewards will be provided. </a></strong>
-               </p>
+               </span></p>
 
                <p>
-                  <span class="label label-info">[Nov, 2024]</span>
+                  <span class="label label-info">[Nov, 2024]</span><span class="news-copy">
                   <a href="news07112024.html"> One paper accepted by <strong>SNL 2024</strong>. Congratulations to Chen Hong! </a>
-               </p>
+               </span></p>
 
                <!-- <p>
-                  <span class="label label-info">[Sep, 2024]</span>
+                  <span class="label label-info">[Sep, 2024]</span><span class="news-copy">
                   <a href="recruitment.html"><strong> Recruitment Notice: Research Assistant Professor at the Chinese University of Hong Kong (香港中文大学研究助理教授招聘公告) </strong></a>
-               </p> -->
+               </span></p> -->
 
                <p>
-                  <span class="label label-info">[July, 2024]</span>
+                  <span class="label label-info">[July, 2024]</span><span class="news-copy">
                   <a href="https://mp.weixin.qq.com/s/6gfrQAlMJOKAbCYrKGHXNQ" target="_blank"> 香港研究资助委员会博士后研究员计划 2024/25 招聘公告 </a>
-               </p>
+               </span></p>
                
                <p>
-                  <span class="label label-info">[Jan, 2024]</span>
+                  <span class="label label-info">[Jan, 2024]</span><span class="news-copy">
                   <a href="news30012024.html"> Congratulations to Professor Feng Gangyi on Receiving the CRF 2023/24 Young Collaborative Research Grant! </a>
-               </p>
+               </span></p>
                <p>
-                  <span class="label label-info">[Jan, 2024]</span>
+                  <span class="label label-info">[Jan, 2024]</span><span class="news-copy">
                   <font color="red">
                   <strong> Openings: </strong>
                   </font>
                   We are currently seeking to recruit two postdoctoral researchers in the field of language cognitive neuroscience. For more information, please click <a href="opening.html">here</a>.
-               </p>
+               </span></p>
+            </div>
             </div>
          </div>
       </div>

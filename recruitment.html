@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -30,15 +31,10 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-         
-         <div class="container-fluid">
-            <div class="row-fluid marketing">
-               <div class="span12">
-                  <h4>Position: Research Assistant Professor at the Chinese University of Hong Kong</h4>
+            </nav>
+         </header>
+         <main class="inner-page recruitment">
+            <h1>Position: Research Assistant Professor at the Chinese University of Hong Kong</h1>
                   <hr>        
                   <p><strong>Department/ Unit: Department of Linguistics and Modern Languages</strong></p>
                   <p><strong>Closing date:  31 Dec 2024</strong></p>
@@ -68,10 +64,7 @@
                   <p>成功应聘者应：(a) 以开展研究为主要职责；(b) 以首席研究员和联合研究员的身份积极争取外部研究基金（例如General Research Fund）；(c) 联合指导本科生和研究生；(d) 承担本科生和研究生的最低限度教学任务。受聘者将与冯刚毅教授在该系的团队密切合作。</p>
                   <p>任命通常以合同形式进行，合同期限最长为三年。申请人应在<b><a href="https://cuhk.taleo.net/careersection/cu_career_teach/jobdetail.ftl?job=240002FH&tz=GMT%2B08%3A00&tzname=Asia%2FHong_Kong">此处</a></b>提交线上申请，并附上完整的简历、出版物清单和求职信，以及三位推荐人的姓名和电子邮件地址（申请人应同意由该推荐人提供推荐信）。申请审查工作将立即开始，并将持续到该职位被填补为止。只有入围的申请人才会收到通知。如有疑问，请联系冯刚毅教授 (g [DOT] feng [AT] cuhk [DOT] edu [DOT] hk)。</p>
                   <p>根据 QS 世界大学排名，香港中文大学位列全球大学前 50 名。大学坐落在提供多种生活可能性的大都市，香港面积的四分之三区域是郊野公园，为学术和个人成长提供了良好的环境。</p>
-               </div>
-            </div>
-         </div>
-         
+         </main>
       </div>
 
       <!-- Le javascript
@@ -79,13 +72,5 @@
       <!-- Placed at the end of the document so the pages load faster -->
       <script src="js/jquery-1.9.1.min.js"></script>
       <script src="js/bootstrap.min.js"></script>
-      <script>
-         $(document).ready(function() {
-             $(document.body).scrollspy({
-                 target: "#navparent"
-             });
-         });
-         
-      </script>
    </body>
 </html>

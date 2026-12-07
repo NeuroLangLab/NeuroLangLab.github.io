@@ -10,19 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li class="active"><a href="#">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -31,13 +31,12 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-         <div class="row-fluid">
-            <div class="span3 bs-docs-sidebar" id="navparent"> 
-               <ul class="nav nav-list bs-docs-sidenav" data-spy="affix" data-offset-top="200" data-offset-bottom="260">
+            </nav>
+         </header>
+         <main class="inner-page people">
+            <div class="directory">
+            <nav aria-label="People" class="directory-index">
+               <ul>
                   <li><a href="#principalinvestigator"> Principal Investigator </a></li>
                   <li><a href="#Postdoc"> Postdoc </a></li>
                   <li><a href="#phdstudents"> PhD Students </a></li>
@@ -46,246 +45,233 @@
                   <li><a href="#visitstudents"> Visiting Students </a></li>
                   <li><a href="#prelabmem"> Previous lab members </a></li>
                </ul>
-            </div>
-            <div class="span9">
+            </nav>
+            <div class="directory-sections">
                <section id="principalinvestigator">
-                  <h3>Principal Investigator</h3>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <h1>Principal Investigator</h1>
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Gangyi_Feng.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong><a href="https://ling.cuhk.edu.hk/people/faculty-linguistics/feng-gangyi/" target="_blank" style="font-size: medium;">Gangyi Feng (冯刚毅)</a></strong>
+                     <div class="profile-details">
+                        <strong><a href="https://ling.cuhk.edu.hk/people/faculty-linguistics/feng-gangyi/" target="_blank">Gangyi Feng (冯刚毅)</a></strong>
                         <br>
-                        <h style="font-weight: bold;">Associate Professor in Cognitive Neuroscience of Language</h>
+                        <strong>Associate Professor in Cognitive Neuroscience of Language</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Postdoc in Department of Communication Sciences and Disorders, UT-Austin, 2017<br>Postdoc in Department of Linguistics and Modern Languages, CUHK, 2016<br>Ph.D. in Psychology, South China Normal University, 2015<br>B.A. in Applied Psychology, South China Normal University, 2009</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> g.feng[at]cuhk.edu.hk</i>
-                        <b style="margin-left: 20px;"><a href="https://scholar.google.com.hk/citations?user=9S4UiKAAAAAJ&hl" target="_blank" style="font-size: 14px;">Google Scholar</a></b>                        
+                        <p>Postdoc in Department of Communication Sciences and Disorders, UT-Austin, 2017<br>Postdoc in Department of Linguistics and Modern Languages, CUHK, 2016<br>Ph.D. in Psychology, South China Normal University, 2015<br>B.A. in Applied Psychology, South China Normal University, 2009</p>
+                        <i class="profile-email"> g.feng[at]cuhk.edu.hk</i>
+                        <b><a href="https://scholar.google.com.hk/citations?user=9S4UiKAAAAAJ&hl" target="_blank">Google Scholar</a></b>                        
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Shaoyun_Yu.png" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong><a href="attachments/CV-ShaoyunYu-2025.pdf" target="_blank" style="font-size: medium;">Shaoyun Yu (于劭赟)</a></strong>
+                     <div class="profile-details">
+                        <strong><a href="attachments/CV-ShaoyunYu-2025.pdf" target="_blank">Shaoyun Yu (于劭赟)</a></strong>
                         <br>
-                        <h style="font-weight: bold;">Research Assistant Professor</h>
+                        <strong>Research Assistant Professor</strong>
                         <br>
-                        <i class="fa fa-envelope" style="font-style: italic;"> shaoyun.yu[at]cuhk.edu.hk</i>                     
+                        <i class="profile-email"> shaoyun.yu[at]cuhk.edu.hk</i>                     
                      </div>
                   </div>
                </section>
                <hr>  
                <section id="Postdoc">
                   <h3>Postdoc</h3>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Weiyi_Li.png" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Weiyi Li (李维毅)</strong>
+                     <div class="profile-details">
+                        <strong>Weiyi Li (李维毅)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Weiyi Li earned her Ph.D. in Applied Linguistics from the Chinese University of Hong Kong, specializing in the psycholinguistics of bilingual and multilingual nonliteral language processing, particularly irony comprehension in second-language learners, and the individual differences in language acquisition. She holds an M.Sc. in Education from the University of Pennsylvania and a B.A. in English/Translation from Central China Normal University.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> weiyili[at]cuhk.edu.hk</i>                
+                        <p>Weiyi Li earned her Ph.D. in Applied Linguistics from the Chinese University of Hong Kong, specializing in the psycholinguistics of bilingual and multilingual nonliteral language processing, particularly irony comprehension in second-language learners, and the individual differences in language acquisition. She holds an M.Sc. in Education from the University of Pennsylvania and a B.A. in English/Translation from Central China Normal University.</p>
+                        <i class="profile-email"> weiyili[at]cuhk.edu.hk</i>                
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Rujun_Duan.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Rujun Duan (段如君)</strong>
+                     <div class="profile-details">
+                        <strong>Rujun Duan (段如君)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Rujun Duan received her Ph.D. in Psychology from The Education University of Hong Kong. Her research interests mainly focus on how children learn and process language, specifically the underlying mechanisms and the developmental trajectory of statistical learning of language acquisition throughout childhood.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> rujunduan[at]cuhk.edu.hk</i>        
+                        <p>Rujun Duan received her Ph.D. in Psychology from The Education University of Hong Kong. Her research interests mainly focus on how children learn and process language, specifically the underlying mechanisms and the developmental trajectory of statistical learning of language acquisition throughout childhood.</p>
+                        <i class="profile-email"> rujunduan[at]cuhk.edu.hk</i>        
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Hanlin_Wu.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong><a href="https://hanlin.phd/" target="_blank" style="font-size: medium;">Hanlin Wu (吴翰林)</a></strong>
+                     <div class="profile-details">
+                        <strong><a href="https://hanlin.phd/" target="_blank">Hanlin Wu (吴翰林)</a></strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Hanlin Wu holds a Ph.D. in Linguistics from The Chinese University of Hong Kong. He is interested in how speech is represented, processed, and learned by human brains (and artificial systems).</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> hanlinwu[at]cuhk.edu.hk</i>      
+                        <p>Hanlin Wu holds a Ph.D. in Linguistics from The Chinese University of Hong Kong. He is interested in how speech is represented, processed, and learned by human brains (and artificial systems).</p>
+                        <i class="profile-email"> hanlinwu[at]cuhk.edu.hk</i>      
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Ming_Song.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong><a href="https://scholar.google.com/citations?user=jFZdDpIAAAAJ" target="_blank" style="font-size: medium;">Ming Song（宋明）</a></strong>
+                     <div class="profile-details">
+                        <strong><a href="https://scholar.google.com/citations?user=jFZdDpIAAAAJ" target="_blank">Ming Song（宋明）</a></strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Ming Song received his Ph.D. in Cognitive Neuroscience and B.S. in Software Engineering from East China Normal University. His research interests focus on semantic representation and processing, with an emphasis on predictive processing, semantic uncertainty, and individual differences.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> mingsong[at]cuhk.edu.hk</i>      
+                        <p>Ming Song received his Ph.D. in Cognitive Neuroscience and B.S. in Software Engineering from East China Normal University. His research interests focus on semantic representation and processing, with an emphasis on predictive processing, semantic uncertainty, and individual differences.</p>
+                        <i class="profile-email"> mingsong[at]cuhk.edu.hk</i>      
                      </div>
                   </div>
                </section>
                <hr>
                <section id="phdstudents">
                   <h3>PhD Students</h3>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Qiren_Dong.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong><a href="https://github.com/HzEdward" target="_blank" style="font-size: medium;">Qiren Dong (董其任)</a></strong>
+                     <div class="profile-details">
+                        <strong><a href="https://github.com/HzEdward" target="_blank">Qiren Dong (董其任)</a></strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Qiren Dong obtained a BSc Computer Science from University College London with the minor in Biomedical Engineering. His principal research interests are in the fields of speech perception and second/third language acquisition, via using computational approaches.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> qiren.dong[at]link.cuhk.edu.hk</i>   
+                        <p>Qiren Dong obtained a BSc Computer Science from University College London with the minor in Biomedical Engineering. His principal research interests are in the fields of speech perception and second/third language acquisition, via using computational approaches.</p>
+                        <i class="profile-email"> qiren.dong[at]link.cuhk.edu.hk</i>   
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Jiayin_Huang.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Jiayin Huang (黄佳吟)</strong>
+                     <div class="profile-details">
+                        <strong>Jiayin Huang (黄佳吟)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Jiayin Huang received her M.A. in Linguistics from the Chinese University of Hong Kong. Her research focuses on non-native grammar learning, particularly in instructor-learner interactive contexts. She is also interested in exploring individual differences that underlie second language grammar learning.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> jiayinhuang[at]link.cuhk.edu.hk</i>   
+                        <p>Jiayin Huang received her M.A. in Linguistics from the Chinese University of Hong Kong. Her research focuses on non-native grammar learning, particularly in instructor-learner interactive contexts. She is also interested in exploring individual differences that underlie second language grammar learning.</p>
+                        <i class="profile-email"> jiayinhuang[at]link.cuhk.edu.hk</i>   
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Zhenjiang_Cui.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Zhenjiang Cui (崔振江)</strong>
+                     <div class="profile-details">
+                        <strong>Zhenjiang Cui (崔振江)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Zhenjiang Cui obtained an MSc in Psychology from Beijing Normal University and a BSc in Biological Science from Northwest A&F University. His primary research interests include cognitive neuroscience, category learning, and semantic representation.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> zhenjiangcui[at]link.cuhk.edu.hk</i>    
+                        <p>Zhenjiang Cui obtained an MSc in Psychology from Beijing Normal University and a BSc in Biological Science from Northwest A&F University. His primary research interests include cognitive neuroscience, category learning, and semantic representation.</p>
+                        <i class="profile-email"> zhenjiangcui[at]link.cuhk.edu.hk</i>    
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Mingchuan_Yang.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Mingchuan Yang (杨明川)</strong>
+                     <div class="profile-details">
+                        <strong>Mingchuan Yang (杨明川)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Mingchuan Yang obtained a B.A. from Nanjing Normal University and an M.A. from Beijing Normal University. His primary research interests focus on the electrophysiological mechanisms of language learning and the effects of non-invasive brain stimulation (NIBS) on modulating language learning and processing abilities.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> mingchuan.yang[at]link.cuhk.edu.hk</i>    
+                        <p>Mingchuan Yang obtained a B.A. from Nanjing Normal University and an M.A. from Beijing Normal University. His primary research interests focus on the electrophysiological mechanisms of language learning and the effects of non-invasive brain stimulation (NIBS) on modulating language learning and processing abilities.</p>
+                        <i class="profile-email"> mingchuan.yang[at]link.cuhk.edu.hk</i>    
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Kangning_Qin.JPG" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Kangning Qin（秦康宁）</strong>
+                     <div class="profile-details">
+                        <strong>Kangning Qin（秦康宁）</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Kangning Qin obtained an MSc in Cognitive Neuroscience from East China Normal University and a BSc in Applied Psychology from Nanjing Normal University. She is interested in how concepts are learned by human brains (and artifical systems).</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> 1155275319[at]link.cuhk.edu.hk</i>    
+                        <p>Kangning Qin obtained an MSc in Cognitive Neuroscience from East China Normal University and a BSc in Applied Psychology from Nanjing Normal University. She is interested in how concepts are learned by human brains (and artifical systems).</p>
+                        <i class="profile-email"> 1155275319[at]link.cuhk.edu.hk</i>    
                      </div>
                   </div>
                </section>
                <hr>
                <section id="researchassistant">
                   <h3>RAs</h3>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Zora.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">LI Man Yee (李敏仪)</strong>
+                     <div class="profile-details">
+                        <strong>LI Man Yee (李敏仪)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Manyee Li received her B.A. degrees in English from the Chongqing University in 2024. She is mainly responsible for preparing the materials needed for the experiments and collecting experimental data.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> Zorali[at]cuhk.edu.hk</i> 
+                        <p>Manyee Li received her B.A. degrees in English from the Chongqing University in 2024. She is mainly responsible for preparing the materials needed for the experiments and collecting experimental data.</p>
+                        <i class="profile-email"> Zorali[at]cuhk.edu.hk</i> 
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Xinwen_Chen.png" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Xinwen Chen (陳欣文)</strong>
+                     <div class="profile-details">
+                        <strong>Xinwen Chen (陳欣文)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Xinwen Chen received a B.A. in English Language and Literature (Teacher Education) from South China Normal University and an M.A. in Linguistics from the Chinese University of Hong Kong. She is currently the lab manager, responsible for lab operations, data collection, and experiment coordination.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> xinwen.chen[at]cuhk.edu.hk</i>  
+                        <p>Xinwen Chen received a B.A. in English Language and Literature (Teacher Education) from South China Normal University and an M.A. in Linguistics from the Chinese University of Hong Kong. She is currently the lab manager, responsible for lab operations, data collection, and experiment coordination.</p>
+                        <i class="profile-email"> xinwen.chen[at]cuhk.edu.hk</i>  
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Yangchenhui_Liu.JPG" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Yangchenhui Liu（刘旸琛卉）</strong>
+                     <div class="profile-details">
+                        <strong>Yangchenhui Liu（刘旸琛卉）</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Yangchenhui Liu holds a B.A. in English Language and Literature from Zhejiang University and an M.Sc. in Applied Linguistics and Second Language Acquisition from the University of Oxford. She currently serves as a Research Assistant, supporting experiment scheduling, data collection, and data management.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> yangchenhuiliu[at]cuhk.edu.hk</i>  
+                        <p>Yangchenhui Liu holds a B.A. in English Language and Literature from Zhejiang University and an M.Sc. in Applied Linguistics and Second Language Acquisition from the University of Oxford. She currently serves as a Research Assistant, supporting experiment scheduling, data collection, and data management.</p>
+                        <i class="profile-email"> yangchenhuiliu[at]cuhk.edu.hk</i>  
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Penghao_Cai.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Penghao Cai (蔡鹏昊)</strong>
+                     <div class="profile-details">
+                        <strong>Penghao Cai (蔡鹏昊)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Penghao Cai holds a B.A. in English from Wuhan University and an M.A. in Chinese Linguistics from The Hong Kong Polytechnic University. He assists with experiment scheduling, data collection, and data management.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> penghaocai@cuhk.edu.hk</i>  
+                        <p>Penghao Cai holds a B.A. in English from Wuhan University and an M.A. in Chinese Linguistics from The Hong Kong Polytechnic University. He assists with experiment scheduling, data collection, and data management.</p>
+                        <i class="profile-email"> penghaocai@cuhk.edu.hk</i>  
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Shanting_Yang.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Shanting Yang (楊善婷)</strong>
+                     <div class="profile-details">
+                        <strong>Shanting Yang (楊善婷)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Shanting Yang holds a B.A. in English (Normal school) from Shenzhen University and an M.A. in Linguistics from the Chinese University of Hong Kong. She currently serves as a Research Assistant, responsible for narration transcription and data collection.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> shantingyang[at]cuhk.edu.hk</i>  
+                        <p>Shanting Yang holds a B.A. in English (Normal school) from Shenzhen University and an M.A. in Linguistics from the Chinese University of Hong Kong. She currently serves as a Research Assistant, responsible for narration transcription and data collection.</p>
+                        <i class="profile-email"> shantingyang[at]cuhk.edu.hk</i>  
                      </div>
                   </div>
-                  <br>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Theresa.JPG" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Man Yu Wong (王雯茹)</strong>
+                     <div class="profile-details">
+                        <strong>Man Yu Wong (王雯茹)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">Man Yu Wong holds a B.A. in Linguistics from The Chinese University of Hong Kong. She currently assists with experimental data collection as well as data organization and verification.</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> manyuwong[at]cuhk.edu.hk</i>  
+                        <p>Man Yu Wong holds a B.A. in Linguistics from The Chinese University of Hong Kong. She currently assists with experimental data collection as well as data organization and verification.</p>
+                        <i class="profile-email"> manyuwong[at]cuhk.edu.hk</i>  
                      </div>
                   </div>
                </section>
                <hr>
                <section id="technician">
                   <h3>Tech</h3>
-                  <div class="row-fluid">
-                     <div class="span3">
+                  <div class="profile">
+                     <div class="profile-photo">
                         <img src="images/Yidu_Wu.jpg" width="150" height="150" alt=""/>
                      </div>
-                     <div class="span9">
-                        <strong style="font-size: medium;">Yidu WU (吳一都)</strong>
+                     <div class="profile-details">
+                        <strong>Yidu WU (吳一都)</strong>
                         <br>
-                        <p style="font-size: 12px;margin: 3px 0;font-style: italic;">BEng CQU, Msc CityU. Computer Science (CS).</p>
-                        <i class="fa fa-envelope" style="font-style: italic;"> yiduwu[at]cuhk.edu.hk</i>  
+                        <p>BEng CQU, Msc CityU. Computer Science (CS).</p>
+                        <i class="profile-email"> yiduwu[at]cuhk.edu.hk</i>  
                      </div>
                   </div>
                </section>
                <hr>
                <section id="visitstudents">
                   <h3>Visiting Students</h3>
-                  <table style="border-collapse: collapse; width: 100%;">
+                  <table>
                      <tr>
                         <td><strong>Shuguang Yang</strong></td>
                         <td>South China Normal University</td>
@@ -299,7 +285,7 @@
                <hr>
                <section id="prelabmem">
                   <h3>Previous Lab Members</h3>
-                  <table style="border-collapse: collapse; width: 100%;">
+                  <table>
                      <tr>
                         <td><strong>Chen Hong</strong></td>
                         <td>Postdoc, now Algorithm Engineer at Intellizon Medical Ltd.</td>
@@ -349,6 +335,7 @@
                <br>
             </div>
          </div>
+         </main>
       </div>
 
       <!-- Le javascript
@@ -356,13 +343,5 @@
       <!-- Placed at the end of the document so the pages load faster -->
       <script src="js/jquery-1.9.1.min.js"></script>
       <script src="js/bootstrap.min.js"></script>
-      <script>
-         $(document).ready(function() {
-             $(document.body).scrollspy({
-                 target: "#navparent"
-             });
-         });
-         
-      </script>
    </body>
 </html>
