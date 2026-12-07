@@ -85,13 +85,6 @@ hr, .home .marketing hr {
 .lab-nav a:hover, .lab-nav .active a { text-decoration: underline; }
 .lab-nav :focus-visible { outline: 2px solid white; outline-offset: -4px; }
 .home .intro { display: block; }
-.home .intro::before {
-    content: "";
-    display: block;
-    width: 96px;
-    border-top: 2px solid gray;
-    margin: -15px auto 32px;
-}
 .home .intro > div { width: 100%; float: none; margin: 0; }
 .lab-panorama { display: block; width: 100%; margin: 0 auto 32px; }
 .home .intro p { margin: 0 0 32px; }
@@ -151,14 +144,8 @@ hr, .home .marketing hr {
 
 /* Interior pages share the reading measure and type scale of the home page. */
 .inner-page { display: flow-root; }
-.inner-page::before {
-    content: "";
-    display: block;
-    width: 96px;
-    margin: 0 auto 1.8em;
-    border-top: 2px solid #808080;
-}
-.inner-page h1 {
+.inner-page h1, .news-title {
+    text-align: center;
     font-size: 1.728em;
     line-height: 1.2;
     margin: 0 0 .8em;
