@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -30,15 +31,13 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
+            </nav>
+         </header>
          
          <div class="container-fluid">
             <div class="row-fluid marketing">
                <div class="span12">
-                  <h4>香港中文大学语言学习神经机制实验室 (Neurobiology of Language Learning Lab, Department of Linguistics and Modern Languages, CUHK) 现面向全球诚聘博士后研究员</h4>
+                  <h1 class="news-title">香港中文大学语言学习神经机制实验室 (Neurobiology of Language Learning Lab, Department of Linguistics and Modern Languages, CUHK) 现面向全球诚聘博士后研究员</h1>
                   <hr>  
                   <strong>一、实验室介绍</strong>  
                   <p>

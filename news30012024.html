@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -30,19 +31,15 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
+            </nav>
+         </header>
          
          <div class="container-fluid">
             <div class="row-fluid marketing">
                <div class="span12">
-                  <h4>Congratulations to Professor Feng Gangyi on Receiving the CRF 2023/24 Young Collaborative Research Grant</h4>
+                  <h1 class="news-title">Congratulations to Professor Feng Gangyi on Receiving the CRF 2023/24 Young Collaborative Research Grant</h1>
                   <hr>
-                  <div class="span4 span4-align-right">
-                    <img src="images/news_30012024.jpg" class="carousel-image" alt=""  style="width: 300px; height: 300px;">     
-                  </div>                 
+                  <img class="award-photo" src="images/news_30012024.jpg" width="300" height="300" alt="">                 
                   <p>
                     The CUHK Faculty of Arts is delighted to an nounce that Professor Feng Gangyi, from the Department of Linguistics and Modern Languages, has been awarded the Collaborative Research Fund (CRF) 2023/24 Young Collaborative Research Grant (YCRG) in the amount of over HK$4.8M.
                   </p>

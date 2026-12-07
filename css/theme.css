@@ -1,101 +1,66 @@
+:root {
+    --ink: #272630;
+    --accent: #623969;
+    --rule: #dedbe0;
+}
+
 body {
-	padding-top: 15px;
-	padding-bottom: 0px;
-	display: flex;
-	flex-direction: column;
-	min-height: 100vh;
-	margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 0 0;
+    color: var(--ink);
+    background: white;
+    font: 16px/1.65 "Segoe UI", Arial, sans-serif;
 }
 
-
-/* Custom container */
-
-.container {
-	flex: 1;
-	margin: 0 auto;
-	max-width: 1000px;
+.container { max-width: 1050px; }
+body > .container {
+    flex: 1;
+    width: calc(100% - 48px);
+    margin: 0 auto 36px;
 }
+a { color: var(--accent); }
+a:hover, a:focus { color: #452048; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2, h3, h4 { font-family: Georgia, "Times New Roman", serif; }
+h4 { font-size: 21px; line-height: 1.35; }
+li { line-height: 1.55; }
+hr { border: 0; border-top: 1px solid var(--rule); }
 
-.container>hr {
-	margin: 20px 0
+.masthead .navbar { margin: 0 0 clamp(24px, 4vw, 48px); }
+.masthead .navbar-inner {
+    padding: 0;
+    background: white;
+    border: 0;
+    border-bottom: 1px solid var(--rule);
+    border-radius: 0;
+    box-shadow: none;
 }
-
-
-/* Customize the navbar links to be fill the entire space of the .navbar */
-
-.navbar .navbar-inner {
-	padding: 0;
+.masthead .navbar .container { width: auto; }
+.masthead .navbar .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    float: none;
+    margin: 0;
 }
-
-.navbar .nav>.active>a {
-    color: #000000;
-    text-decoration: none;
-    background-color: #ffffff;
-    -webkit-box-shadow: inset 0 3px 8px rgba(0,0,0,0.125);
-    -moz-box-shadow: inset 0 3px 8px rgba(0,0,0,0.125);
-    box-shadow: inset 0 3px 8px rgba(0,0,0,0.125);
+.masthead .navbar .nav > li { float: none; }
+.masthead .navbar .nav > li > a {
+    padding: 12px 8px 10px;
+    border-bottom: 2px solid transparent;
+    color: var(--ink);
+    font-weight: 600;
+    text-shadow: none;
 }
-
-.navbar .nav {
-	margin: 0;
-	display: table;
-	width: 100%;
+.masthead .navbar .nav > li > a:hover,
+.masthead .navbar .nav > .active > a {
+    color: var(--accent);
+    border-bottom-color: currentColor;
+    background: transparent;
+    box-shadow: none;
 }
-
-.navbar .nav li {
-	display: table-cell;
-	width: 1%;
-	float: none;
-	color: #000;
-	text-shadow: none;
-}
-
-.navbar .nav li a {
-	font-weight: bold;
-	text-align: center;
-	border-left: 1px solid rgba(255, 255, 255, .75);
-	border-right: 1px solid rgba(0, 0, 0, .1);
-	color: #ffffff;
-	background-color: #000000;
-	text-shadow: none;
-}
-
-.navbar .nav li:first-child a {
-	border-left: 0;
-	border-radius: 3px 0 0 3px;
-}
-
-.navbar .nav li:last-child a {
-	border-right: 0;
-	border-radius: 0 3px 3px 0;
-}
-
-body>.navbar {
-	font-size: 13px
-}
-
-
-/* Change the docs' brand */
-
-body>.navbar .brand {
-	padding-right: 0;
-	padding-left: 0;
-	margin-left: 20px;
-	float: right;
-	font-weight: bold;
-	color: #000;
-	text-shadow: 0 1px 0 rgba(255, 255, 255, .1), 0 0 30px rgba(255, 255, 255, .125);
-	-webkit-transition: all .2s linear;
-	-moz-transition: all .2s linear;
-	transition: all .2s linear;
-}
-
-body>.navbar .brand:hover {
-	text-decoration: none;
-	text-shadow: 0 1px 0 rgba(255, 255, 255, .1), 0 0 30px rgba(255, 255, 255, .4);
-}
-
-
 /* Sidenav for Docs
          -------------------------------------------------- */
 
@@ -412,10 +377,12 @@ body>.navbar .brand:hover {
 
 .jumbotron {
 	background-image: url('../img/subhead2.png');
-	background-size: 100% 100%;
+	background-size: contain;
+    background-repeat: no-repeat;
+    aspect-ratio: 2000 / 271;
 	background-position: center;
 	position: relative;
-	padding: 135px 0px 0px 0px;
+	padding: 0;
 	color: white;
 	text-align: center;
 	text-shadow: 0 1px 3px rgba(0, 0, 0, .4), 0 0 30px rgba(0, 0, 0, .075);
@@ -607,4 +574,71 @@ ul.sponsors {
 #footer address {
 	color: #8F8F8F;
 	font-size: 11px;
+}
+/* Home page */
+.home .intro p { margin: 0; }
+#main-carousel { margin: 0; }
+#main-carousel .item > a {
+    height: clamp(240px, 31vw, 350px);
+    background: #f7f6f7;
+}
+#main-carousel .carousel-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+#main-carousel .carousel-caption {
+    position: static;
+    min-height: 3em;
+    height: auto;
+    padding: 12px 0 0;
+    background: transparent;
+}
+#main-carousel .carousel-caption h4 {
+    margin: 0;
+    color: var(--ink);
+    font: 600 15px/1.5 "Segoe UI", Arial, sans-serif;
+}
+#main-carousel .carousel-indicators {
+    position: static;
+    margin: 6px 0 0;
+    line-height: 1;
+}
+#main-carousel .carousel-indicators li { background: #aaa4ad; }
+#main-carousel .carousel-indicators .active { background: var(--accent); }
+.home .marketing h4 { margin: 24px 0 16px; font-size: 30px; }
+.home .marketing p {
+    position: relative;
+    margin: 0;
+    padding: 13px 0 13px 8rem;
+    border-bottom: 1px solid var(--rule);
+}
+.home .marketing .label {
+    position: absolute;
+    left: 0;
+    top: 16px;
+    padding: 0;
+    background: transparent;
+    color: #615c65;
+    font-size: 14px;
+    font-weight: normal;
+    text-shadow: none;
+}
+@media (min-width: 768px) {
+    .home .intro {
+        display: grid;
+        grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+        gap: clamp(26px, 4vw, 56px);
+    }
+    .home .intro::before, .home .intro::after { display: none; }
+    .home .intro > div { width: auto; margin: 0; float: none; }
+}
+@media (max-width: 767px) {
+    body { padding: 12px 0 0; }
+    body > .container { width: calc(100% - 32px); }
+    .masthead .navbar .nav { justify-content: flex-start; gap: 0 10px; }
+    .masthead .navbar .nav > li > a { padding: 8px 3px; font-size: 15px; }
+    .home .intro p { margin-bottom: 20px; }
+    .home .marketing p { padding: 12px 0; }
+    .home .marketing .label { position: static; display: block; margin-bottom: 4px; }
 }

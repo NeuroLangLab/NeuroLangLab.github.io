@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -30,16 +31,12 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-
-         <h4>Funding Awards</h4>
-         <hr>
-         <p>
-            <strong>External Awards as PC/PI/Co-PI</strong>
-            <ul>
+            </nav>
+         </header>
+         <main class="inner-page grant">
+            <h1>Funding Awards</h1>
+         <h3>External Awards as PC/PI/Co-PI</h3>
+<ul class="entry-list">
                <li class="grants">RGC CRF Young Collaborative Research Grant (<b>YCRG</b>). A Predictive Personalization Approach to Enhance Foreign Language Learning and Teaching (Ref. No. C4001-23Y). Role: <b>PC. HK$ 4,845,992</b>. 2024-2027. Ongoing.</li>
                <li class="grants">National Natural Science Foundation of China (<b>NSFC</b>), Excellent Young Scientists Fund (Hong Kong & Macao) (國家優秀青年科學基金項目（港澳）). Cognitive Neuroscience of Language Learning (Ref. No. 32322090). Role: <b>PI. RMB￥2,000,000</b>. 2024-2026. Ongoing.</li>
                <li class="grants">RGC General Research Fund (<b>GRF</b>). Neurophysiological Markers of Successful Normalization and Abstraction in Speech Learning (Ref. No. 14621424). Role: <b>PI. HK$ 708,894</b>. 2025-2027. Ongoing.</li>
@@ -50,10 +47,8 @@
                <li class="grants">RGC Collaborative Research Fund (<b>CRF</b>). A Predict-to-Prescribe Approach to Social Communication Treatment in Chinese Preschool Children with Autism Spectrum Disorder (Ref. No. C4024-21GF). Role: <b>Co-PI. HK$ 7,974,224</b>. 2022-2025. Ongoing.</li>
                <li class="grants">RGC Collaborative Research Fund (<b>CRF</b>). Using Advanced Neuroimaging to Predict Language and Cognitive Outcomes in Pre-Term Infants (Ref. No. C4055-19G). Role: <b>Co-PI, HK$ 5,559,743</b>. 2020-2023. Completed.</li>
             </ul>
-         </p>
-         <p>
-            <strong>Other External Awards as Co-I</strong>
-            <ul>
+         <h3>Other External Awards as Co-I</h3>
+<ul class="entry-list">
                <li class="grants">Department of Science and Technology of Guangdong Province, Guangdong Province Key Areas Research and Development Program Project. Neural Mechanisms and Applications of Multimodal Integration in Language Processing (廣東省重點領域研發計畫專案, 語言加工中多模態整合的腦機制及其應用) (Ref. No. 2023B0303010004). Role: <b>Co-I, RMB￥5,000,000</b>. 2023-2026. Ongoing.</li>
                <li class="grants">National Natural Science Foundation of China (NSFC). The brain reorganization after hearing loss and rehabilitation: mechanism and prognosis (聽覺障礙與跨模態大腦皮層重組:機制與預後) (NSFC Ref. No. 32171051). Role: <b>Co-I. RMB￥650,000</b>. 2022-2025. Ongoing.</li>
                <li class="grants">RGC, General Research Fund (GRF). Using Neuroimaging to Predict Language Outcomes in Chinese-Learning Children with Cochlear Implants (Ref. No. 14605119). Role: <b>Co-I. HK$ 800,020</b>. 2020-2022. Completed.</li>
@@ -62,8 +57,7 @@
                <li class="grants">National Social Science Foundation of China (NSSFC), Key Research Project. Research on Chinese Concept Representation and Semantic Integration (漢語概念表徵與語義整合研究) (Ref. No. 15AZD048). (Role: <b>Co-I). RMB￥350,000</b>. 2016-2018. Completed.</li>
                <li class="grants">National Natural Science Foundation of China (NSFC), General Research Project. The Role of the Anterior Temporal Lobe in Semantic Processing (左側顳葉前部在語義加工中的作用) (Ref. No. 31271086). Role: <b>Co-I. RMB￥800,000</b>. 2013-2016. Completed.</li>
             </ul>
-         </p>
-         <hr>
+         </main>
       </div>
 
       <!-- Le javascript
@@ -71,13 +65,5 @@
       <!-- Placed at the end of the document so the pages load faster -->
       <script src="js/jquery-1.9.1.min.js"></script>
       <script src="js/bootstrap.min.js"></script>
-      <script>
-         $(document).ready(function() {
-             $(document.body).scrollspy({
-                 target: "#navparent"
-             });
-         });
-         
-      </script>
    </body>
 </html>

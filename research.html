@@ -10,18 +10,19 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <link href="css/lab-layout.css" rel="stylesheet">
+      <script defer src="js/navigation.js"></script>
    </head>
    <body>
       <div class="container">
-         <header class="jumbotron subhead" id="overview">
-            <!-- <p class="lead"> The Chinese University of Hong Kong </p>
-            <h1>Neurobiology of Language Lab (NLL)</h1> -->
-         </header>
-         <div class="masthead">
-            <div class="navbar">
-               <div class="navbar-inner">
-                  <div class="container">
-                     <ul class="nav">
+         <header class="lab-header" id="overview">
+            <div class="lab-brand">
+               <a href="index.html" rel="home">Neurobiology of Language Learning (NLL) lab</a>
+               <p>The Chinese University of Hong Kong</p>
+            </div>
+            <nav class="lab-nav" aria-label="Main navigation">
+               <button type="button" hidden aria-expanded="false" aria-controls="lab-links">Menu <span aria-hidden="true">+</span></button>
+               <ul id="lab-links">
                         <li><a href="index.html">Home</a></li>
                         <li><a href="people.html">People</a></li>
                         <li><a href="publication.html">Publications</a></li>
@@ -30,25 +31,21 @@
                         <li><a href="resource.html">Resources</a></li>
                         <li><a href="opening.html">Join Us</a></li>
                      </ul>
-                  </div>
-               </div>
-            </div>
-         </div>
-         
-
-         <h4>A Predictive Personalization Approach to Enhance Foreign Language Learning and Teaching</h4>
-         <hr>
-         <div class="span4 span4-align-right">
+            </nav>
+         </header>
+         <main class="inner-page research">
+            <h1>A Predictive Personalization Approach to Enhance Foreign Language Learning and Teaching</h1>
+         <div class="study-poster">
             <img src="images/YCRG.jpg" class="carousel-image" alt="">     
           </div>
-         <strong>About the Study</strong>  
+         <h3>About the Study</h3>  
          <p>
             This research project explores innovative, personalized approaches to foreign language learning and teaching, aiming to enhance students' learning experiences and improve instructional effectiveness. Funded by the Youth Collaborative Research Grant (YCRG), this longitudinal study was conducted to analyze how students learn a third language - German or French.
          </p>
-         <strong>Research Team</strong> 
+         <h3>Research Team</h3> 
          <p>
-            This study is led by Prof. Feng Gangyi from the Chinese University of Hong Kong, with a team of esteemed co-investigators:
-            <ul>
+            This study is led by Prof. Feng Gangyi from the Chinese University of Hong Kong, with a team of esteemed co-investigators:</p>
+         <ul>
                <li>Prof. MAI Ziyin (CUHK)</li>
                <li>Prof. TONG Xiuhong (EdUHK)</li>
                <li>Prof. OUYANG Guang (HKU)</li>
@@ -56,38 +53,33 @@
                <li>Prof. YIP Virginia Choy-yin (CUHK)</li>
                <li>Prof. KANG Xin (CQU)</li>
             </ul>
-         </p>
-         <strong>What to Expect</strong> 
+         <h3>What to Expect</h3> 
          <p>
             Testing Details:
-            The study will assess your language learning abilities through various tests, including:
+            The study will assess your language learning abilities through various tests, including:</p>
+         <ul>
             <li>Language learning ability tests across multiple dimensions, including pronunciation, vocabulary, grammar, and pragmatics</li>
             <li>Language learning motivation questionnaire</li>
-            <li>Cognitive ability tests, including both verbal and non-verbal intelligence assessments</li>
-         </p>
-         <strong>Who Can Participate?</strong> 
+            <li>Cognitive ability tests, including both verbal and non-verbal intelligence assessments</li></ul>
+         <h3>Who Can Participate?</h3> 
          <p>
-            We invite participants who meet the following criteria:
+            We invite participants who meet the following criteria:</p>
+         <ul>
             <li>Native speakers of Cantonese or Mandarin</li>
-            <li>Currently enrolled in a French or German course at CUHK</li>
-         </p>
-         <strong>Benefits of Participation</strong> 
+            <li>Currently enrolled in a French or German course at CUHK</li></ul>
+         <h3>Benefits of Participation</h3> 
          <p>
-            By taking part in this study, you will receive:
+            By taking part in this study, you will receive:</p>
+         <ul>
             <li>Research Allowance: HKD $80 per hour, with an additional Bonus upon completing all tests (Total: HKD $400–$500).</li>
-            <li>Free Language & Cognitive Ability Assessment Report</li>
-         </p>
-         <strong>Time Commitment & Location</strong> 
-         <p>
-            <li>Participants will be required to attend two sessions (each lasting approximately 2 - 2.5 hours)</li>
-            <li>Testing will take place at The Chinese University of Hong Kong (CUHK): Leung Kau Kui Building (GF), Hui Yeung Shing Building (4F)</li>
-         </p>
+            <li>Free Language & Cognitive Ability Assessment Report</li></ul>
+         <h3>Time Commitment & Location</h3> 
+         <ul><li>Participants will be required to attend two sessions (each lasting approximately 2 - 2.5 hours)</li>
+            <li>Testing will take place at The Chinese University of Hong Kong (CUHK): Leung Kau Kui Building (GF), Hui Yeung Shing Building (4F)</li></ul>
          <p>
             Join us in shaping the future of foreign language learning through personalized and innovative research! Scan the QR code in the poster or click <b><a href="http://137.189.158.12/limesurvey/index.php?r=survey/index&sid=199146&lang=zh-Hant-HK" target="_blank">here</a></b>.
          </p>
-         <hr>
-         <br/>
-
+         </main>
       </div>
 
       <!-- Le javascript
@@ -95,13 +87,5 @@
       <!-- Placed at the end of the document so the pages load faster -->
       <script src="js/jquery-1.9.1.min.js"></script>
       <script src="js/bootstrap.min.js"></script>
-      <script>
-         $(document).ready(function() {
-             $(document.body).scrollspy({
-                 target: "#navparent"
-             });
-         });
-         
-      </script>
    </body>
 </html>
