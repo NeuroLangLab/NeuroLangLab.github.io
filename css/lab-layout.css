@@ -200,3 +200,14 @@ hr, .home .marketing hr {
     .profile-photo img { max-width: 120px; }
     .study-poster { float: none; width: min(100%, 350px); margin: 0 auto 1.5em; }
 }
+
+.award-photo {
+    float: right;
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 0 1em 1.5em;
+}
+@media (max-width: 600px) {
+    .award-photo { display: block; float: none; margin: 0 auto 1em; }
+}
